@@ -127,7 +127,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 */
 
-/* Techline | Obsidian theme | Weylan | 1.6.0 */
+/* Techline | Obsidian theme | Weylan | 1.7.0 */
 
 @font-face{
  font-family:"Techline Sans";
@@ -4253,129 +4253,154 @@ body.is-mobile .markdown-rendered{--lt-notice-icon-top:14px}
 
 /* Explicit status tags in task lists and stage reports. */
 
-body:is(.theme-light,.theme-dark) .markdown-rendered :is(li.task-list-item,.callout[data-callout="stages"]) a.tag:is([href="#\5f85\5f00\59cb"],[href="#\8fdb\884c\4e2d"],[href="#\5f85\786e\8ba4"],[href="#\5f85\5904\7406"],[href="#\5df2\5b8c\6210"],[href="#\5f85\5ba1\6838"],[href="#\5ba1\6838\4e2d"],[href="#\5df2\901a\8fc7"],[href="#\5df2\9a73\56de"],[href="#\5f85\4fee\6539"],[href="#\98ce\9669"],[href="#\9519\8bef"],[href="#\53d7\963b"],[href="#\5ef6\671f"],[href="#\8d85\65f6"],[href="#\5931\8d25"],[href="#\7b49\5f85\53cd\9988"],[href="#\7b49\5f85\4f9d\8d56"],[href="#\6682\505c"],[href="#\6401\7f6e"],[href="#\5df2\53d6\6d88"],[href="#\5df2\7ec8\6b62"],[href="#\5df2\5173\95ed"],[href="#\5df2\5f52\6863"]) {
- &[href="#\5f85\5f00\59cb"] {
+body:is(.theme-light,.theme-dark) .markdown-rendered :is(li.task-list-item,.callout[data-callout="stages"]) a.tag:is([href="#\5f85\5f00\59cb"],[href="#Queued"],[href="#\8fdb\884c\4e2d"],[href="#Active"],[href="#\5f85\786e\8ba4"],[href="#Pending"],[href="#\5f85\5904\7406"],[href="#Open"],[href="#\5df2\5b8c\6210"],[href="#Done"],[href="#\5f85\5ba1\6838"],[href="#Submitted"],[href="#\5ba1\6838\4e2d"],[href="#Reviewing"],[href="#\5df2\901a\8fc7"],[href="#Approved"],[href="#\5df2\9a73\56de"],[href="#Rejected"],[href="#\5f85\4fee\6539"],[href="#Revise"],[href="#\98ce\9669"],[href="#Risk"],[href="#\9519\8bef"],[href="#Error"],[href="#\53d7\963b"],[href="#Blocked"],[href="#\5ef6\671f"],[href="#Delayed"],[href="#\8d85\65f6"],[href="#Timeout"],[href="#\5931\8d25"],[href="#Failed"],[href="#\7b49\5f85\53cd\9988"],[href="#Feedback"],[href="#\7b49\5f85\4f9d\8d56"],[href="#Dependency"],[href="#\6682\505c"],[href="#Paused"],[href="#\6401\7f6e"],[href="#Deferred"],[href="#\5df2\53d6\6d88"],[href="#Canceled"],[href="#\5df2\7ec8\6b62"],[href="#Stopped"],[href="#\5df2\5173\95ed"],[href="#Closed"],[href="#\5df2\5f52\6863"],[href="#Archived"]) {
+ &[href="#\5f85\5f00\59cb"],&[href="#Queued"] {
  --status-label:"\5f85\5f00\59cb";
  --status-ink:var(--lt-queued)
 }
 
- &[href="#\8fdb\884c\4e2d"] {
+ &[href="#\8fdb\884c\4e2d"],&[href="#Active"] {
  --status-label:"\8fdb\884c\4e2d";
  --status-ink:var(--lt-active)
 }
 
- &[href="#\5f85\786e\8ba4"] {
+ &[href="#\5f85\786e\8ba4"],&[href="#Pending"] {
  --status-label:"\5f85\786e\8ba4";
  --status-ink:var(--lt-rose)
 }
 
- &[href="#\5f85\5904\7406"] {
+ &[href="#\5f85\5904\7406"],&[href="#Open"] {
  --status-label:"\5f85\5904\7406";
  --status-ink:var(--lt-orange)
 }
 
- &[href="#\5df2\5b8c\6210"] {
+ &[href="#\5df2\5b8c\6210"],&[href="#Done"] {
  --status-label:"\5df2\5b8c\6210";
  --status-ink:#007450;
  body.theme-dark & {--status-ink:#64e4af}
 }
 
- &[href="#\5f85\5ba1\6838"] {
+ &[href="#\5f85\5ba1\6838"],&[href="#Submitted"] {
  --status-label:"\5f85\5ba1\6838";
  --status-ink:var(--lt-blue)
 }
 
- &[href="#\5ba1\6838\4e2d"] {
+ &[href="#\5ba1\6838\4e2d"],&[href="#Reviewing"] {
  --status-label:"\5ba1\6838\4e2d";
  --status-ink:var(--lt-active)
 }
 
- &[href="#\5df2\901a\8fc7"] {
+ &[href="#\5df2\901a\8fc7"],&[href="#Approved"] {
  --status-label:"\5df2\901a\8fc7";
  --status-ink:#006d60;
  body.theme-dark & {--status-ink:#61dfca}
 }
 
- &[href="#\5df2\9a73\56de"] {
+ &[href="#\5df2\9a73\56de"],&[href="#Rejected"] {
  --status-label:"\5df2\9a73\56de";
  --status-ink:var(--lt-blocked)
 }
 
- &[href="#\5f85\4fee\6539"] {
+ &[href="#\5f85\4fee\6539"],&[href="#Revise"] {
  --status-label:"\5f85\4fee\6539";
  --status-ink:var(--lt-orange)
 }
 
- &[href="#\98ce\9669"] {
+ &[href="#\98ce\9669"],&[href="#Risk"] {
  --status-label:"\98ce\9669";
  --status-ink:var(--lt-orange)
 }
 
- &[href="#\9519\8bef"] {
+ &[href="#\9519\8bef"],&[href="#Error"] {
  --status-label:"\9519\8bef";
  --status-ink:var(--lt-blocked)
 }
 
- &[href="#\53d7\963b"] {
+ &[href="#\53d7\963b"],&[href="#Blocked"] {
  --status-label:"\53d7\963b";
  --status-ink:var(--lt-blocked)
 }
 
- &[href="#\5ef6\671f"] {
+ &[href="#\5ef6\671f"],&[href="#Delayed"] {
  --status-label:"\5ef6\671f";
  --status-ink:var(--lt-blue)
 }
 
- &[href="#\8d85\65f6"] {
+ &[href="#\8d85\65f6"],&[href="#Timeout"] {
  --status-label:"\8d85\65f6";
  --status-ink:var(--lt-orange)
 }
 
- &[href="#\5931\8d25"] {
+ &[href="#\5931\8d25"],&[href="#Failed"] {
  --status-label:"\5931\8d25";
  --status-ink:var(--lt-blocked)
 }
 
- &[href="#\7b49\5f85\53cd\9988"] {
+ &[href="#\7b49\5f85\53cd\9988"],&[href="#Feedback"] {
  --status-label:"\7b49\5f85\53cd\9988";
  --status-ink:var(--lt-cyan)
 }
 
- &[href="#\7b49\5f85\4f9d\8d56"] {
+ &[href="#\7b49\5f85\4f9d\8d56"],&[href="#Dependency"] {
  --status-label:"\7b49\5f85\4f9d\8d56";
  --status-ink:var(--lt-violet)
 }
 
- &[href="#\6682\505c"] {
+ &[href="#\6682\505c"],&[href="#Paused"] {
  --status-label:"\6682\505c";
  --status-ink:var(--lt-orange)
 }
 
- &[href="#\6401\7f6e"] {
+ &[href="#\6401\7f6e"],&[href="#Deferred"] {
  --status-label:"\6401\7f6e";
  --status-ink:var(--lt-violet)
 }
 
- &[href="#\5df2\53d6\6d88"] {
+ &[href="#\5df2\53d6\6d88"],&[href="#Canceled"] {
  --status-label:"\5df2\53d6\6d88";
  --status-ink:var(--lt-queued)
 }
 
- &[href="#\5df2\7ec8\6b62"] {
+ &[href="#\5df2\7ec8\6b62"],&[href="#Stopped"] {
  --status-label:"\5df2\7ec8\6b62";
  --status-ink:var(--lt-blocked)
 }
 
- &[href="#\5df2\5173\95ed"] {
+ &[href="#\5df2\5173\95ed"],&[href="#Closed"] {
  --status-label:"\5df2\5173\95ed";
  --status-ink:#246263;
  body.theme-dark & {--status-ink:#89dbd5}
 }
 
- &[href="#\5df2\5f52\6863"] {
+ &[href="#\5df2\5f52\6863"],&[href="#Archived"] {
  --status-label:"\5df2\5f52\6863";
  --status-ink:var(--lt-queued)
 }
+
+ &[href="#Queued"]{--status-label:"Queued"}
+ &[href="#Active"]{--status-label:"Active"}
+ &[href="#Pending"]{--status-label:"Pending"}
+ &[href="#Open"]{--status-label:"Open"}
+ &[href="#Done"]{--status-label:"Done"}
+ &[href="#Submitted"]{--status-label:"Submitted"}
+ &[href="#Reviewing"]{--status-label:"Reviewing"}
+ &[href="#Approved"]{--status-label:"Approved"}
+ &[href="#Rejected"]{--status-label:"Rejected"}
+ &[href="#Revise"]{--status-label:"Revise"}
+ &[href="#Risk"]{--status-label:"Risk"}
+ &[href="#Error"]{--status-label:"Error"}
+ &[href="#Blocked"]{--status-label:"Blocked"}
+ &[href="#Delayed"]{--status-label:"Delayed"}
+ &[href="#Timeout"]{--status-label:"Timeout"}
+ &[href="#Failed"]{--status-label:"Failed"}
+ &[href="#Feedback"]{--status-label:"Feedback"}
+ &[href="#Dependency"]{--status-label:"Dependency"}
+ &[href="#Paused"]{--status-label:"Paused"}
+ &[href="#Deferred"]{--status-label:"Deferred"}
+ &[href="#Canceled"]{--status-label:"Canceled"}
+ &[href="#Stopped"]{--status-label:"Stopped"}
+ &[href="#Closed"]{--status-label:"Closed"}
+ &[href="#Archived"]{--status-label:"Archived"}
 
  display:inline-block;
  vertical-align:middle;

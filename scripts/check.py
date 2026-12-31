@@ -33,3 +33,32 @@ for link in re.findall(r"\]\(([^)]+)\)", (root / "README.md").read_text()):
     if not link.startswith("https://"):
         assert (root / link.split("#")[0]).exists(), link
 print("Techline", manifest["version"], "passed")
+
+# Keep the standalone example portable, including after the file is renamed.
+showcase = (root / "examples/Showcase.md").read_text()
+assert not re.search(r"[\u3400-\u9fff]|/Users/|file://|obsidian://", showcase)
+sections = re.findall(r"^## (.+)$", showcase, re.M)
+assert sections[0] == "Contents" and len(sections[1:]) == 11
+assert re.findall(r"^- \[\[#([^|]+)\|[^\]]+\]\]$", showcase, re.M) == sections[1:]
+headings = re.findall(r"^#{1,3} (.+)$", showcase, re.M)
+assert len(set(headings)) == len(headings)
+assert showcase.count("\n### ") == 48
+for target in re.findall(r"\[\[([^|\]]+)", showcase):
+    assert target.startswith("#")
+    if target.startswith("#^"):
+        assert showcase.count(" " + target[1:] + "\n") == 1
+    else:
+        assert target[1:] in headings, target
+blocks = re.findall(r"^```(techline[\w-]*)\n([\s\S]*?)\n```$", showcase, re.M)
+assert len(blocks) == 10
+assert {src for kind, src in blocks if kind == "techline-preview"} == {
+    "tasks", "stages", "dialogue", "callouts", "faq"
+}
+assert {src for kind, src in blocks if kind == "techline"} == {
+    "leaderboard", "cohort-table", "streak-peek-card"
+}
+forms = [json.loads(src) for kind, src in blocks if kind == "techline-confirm"]
+assert len(forms) == 2 and forms[1]["mode"] == "manual"
+assert forms[0]["options"][forms[0]["result"]["choice"]]["title"] == forms[0]["result"]["selected"]
+assert "releases/latest/download/Techline-Showcase.md" in (root / "README.md").read_text()
+print("Showcase passed")

@@ -6,6 +6,12 @@ Track a release from its first checklist to deployment in one note. Use the them
 
 ![Techline — task and deployment progress](screenshots/cover.png)
 
+## Explore Techline
+
+[**Download Showcase**](https://github.com/latenors/techline/releases/latest/download/Techline-Showcase.md) · [View Markdown source](https://github.com/latenors/techline/blob/main/examples/Showcase.md?plain=1)
+
+Save the file anywhere in your vault. Open it in Reading view to explore all 11 categories, then switch to Source mode to copy an example. **Native** examples work with the theme alone. **Studio** labels identify interactive features that require [Techline Studio 1.4.0](https://github.com/latenors/techline/releases/latest/download/techline-studio.zip). Forms save answers in the note and activity charts read your vault.
+
 ## Contents
 
 - [Installation](#installation)
@@ -61,7 +67,7 @@ For a board, group `todo`, `info` and `success` callouts inside an `example` cal
 
 ## Tasks and deployment
 
-Use Markdown checkboxes for tasks. In Reading view, 24 built-in status tags with Chinese names appear as filled badges with white text. The original hashtag remains searchable. In an `[!stages]` callout, bold the current step. Use `|done` or `|blocked` for the overall state.
+Use Markdown checkboxes for tasks. In Reading view, 24 built-in status tags such as `#Queued`, `#Active`, `#Blocked` and `#Done` appear as filled badges with white text. The original hashtag remains searchable. In an `[!stages]` callout, bold the current step. Use `|done` or `|blocked` for the overall state.
 
 > [!stages] Website update
 > 1. Plan
@@ -71,7 +77,7 @@ Use Markdown checkboxes for tasks. In Reading view, 24 built-in status tags with
 
 Green marks completed work, purple marks the current step, red indicates a blocker and gray marks work that has yet to start. The manual checklist and deployment timeline share this palette.
 
-Studio adds completion counts, interactive examples and a deployment timeline from a table inside `[!progress]`. Choose a 7-, 14- or 30-day window, or show all dates. The timeline reads the original Chinese column names. Without Studio, the table stays readable and the `techline-preview`, `techline-confirm` and `techline` blocks display their source.
+Studio adds completion counts, interactive examples and a deployment timeline from a table inside `[!progress]`. Choose a 7-, 14- or 30-day window, or show all dates. Use the columns Date, Stage, Task, Status, Owner and Notes. Earlier column names still work. Without Studio, the table stays readable and the `techline-preview`, `techline-confirm` and `techline` blocks display their source.
 
 ![Task list, stage progress and timeline](screenshots/task-progress.png)
 
