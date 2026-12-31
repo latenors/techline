@@ -1,0 +1,10 @@
+.DS_Store
+.obsidian/
+.trash/
+.env*
+node_modules/
+dist/
+*.zip
+__pycache__/
+
+.factory/settings.local.json
