@@ -3346,7 +3346,7 @@ white-space:nowrap}
 body .markdown-rendered td>a.tag.lt-outlined{display:inline-block;
 max-width:100%}
 
-body .markdown-rendered a.tag.lt-outlined:hover{background:#fff}
+body .markdown-rendered a.tag.lt-outlined:hover{background:#eee}
 
 @media screen {
  body.theme-light{--lt-panel-outline:#52525b;
