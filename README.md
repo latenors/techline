@@ -35,9 +35,9 @@ For AI-assisted writing, attach the file or give your assistant the raw link abo
 
 **Requirements.** Obsidian 1.6.0 or later. Techline uses system fonts and embeds its icons for offline use. Only `manifest.json` and `theme.css` are required. To install manually without the ZIP, copy both files from the same [release](https://github.com/latenors/techline/releases/latest) to `.obsidian/themes/Techline/`.
 
-**Style template.** [Save the current sample note](https://raw.githubusercontent.com/latenors/techline/main/examples/Showcase.md) separately. Community theme installation does not copy notes into your vault. For the new table footer and updated dark mode, use [theme.css](https://github.com/latenors/techline/raw/refs/heads/main/theme.css) and [manifest.json](https://github.com/latenors/techline/raw/refs/heads/main/manifest.json) from main together. These changes are not in the 1.8.0 release.
+**Style template.** [Save the current sample note](https://raw.githubusercontent.com/latenors/techline/main/examples/Showcase.md) separately. Community theme installation does not copy notes into your vault. Techline 1.8.1 includes the table footer and updated dark mode.
 
-**[Techhub](https://github.com/latenors/techhub) is optional.** Install it separately using the [plugin instructions](https://github.com/latenors/techhub#install). Enable Techhub in Community plugins and open Reading view. Existing `techline`, `techline-confirm` and `techline-preview` blocks keep working.
+**[Techhub](https://github.com/latenors/techhub) is optional.** Download [Techhub 1.4.1](https://github.com/latenors/techhub/releases/download/1.4.1/techhub.zip) separately. Extract the `techhub` folder into `.obsidian/plugins/` and restart Obsidian. Enable Techhub in Community plugins and open Reading view. Existing `techline`, `techline-confirm` and `techline-preview` blocks keep working.
 
 **Style Settings** lets you adjust line height, reading width, title and file tree sizes, callout icon size, table density, list markers and card shadows.
 

@@ -1,9 +1,8 @@
 # Changelog
 
-## Unreleased
+## 1.8.1
 
 - Link the optional Techhub plugin and preserve existing code block names.
-
 - Add a Markdown table footer and multiline Mermaid labels to the style template.
 - Align callout icons with titles and unify emphasis across light and dark modes.
 - Improve dark sidebar contrast, search focus borders and nested quotes.
