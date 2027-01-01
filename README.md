@@ -1,6 +1,6 @@
 # Techline
 
-A standalone light and dark theme for Obsidian with Markdown task lists, stage trackers, cards, boards, tables and Mermaid diagrams.
+A standalone Obsidian theme for light and dark mode. Build tables, boards and release plans with an AI-ready Markdown style template.
 
 Track a release from its first checklist to deployment in one note. Use the theme on its own for Markdown layouts. Techline Studio adds interactive charts, list sorting and forms that save decisions in the note.
 
@@ -8,9 +8,13 @@ Track a release from its first checklist to deployment in one note. Use the them
 
 ## Explore Techline
 
-[**Download Showcase**](https://github.com/latenors/techline/releases/latest/download/Techline-Showcase.md) · [View Markdown source](https://github.com/latenors/techline/blob/main/examples/Showcase.md?plain=1)
+[**Download the Markdown style template**](https://raw.githubusercontent.com/latenors/techline/main/examples/Showcase.md) · [Read the source](https://github.com/latenors/techline/blob/main/examples/Showcase.md?plain=1)
 
-Save the file anywhere in your vault. Open it in Reading view to explore all 11 categories, then switch to Source mode to copy an example. **Native** examples work with the theme alone. **Studio** labels identify interactive features that require [Techline Studio 1.4.0](https://github.com/latenors/techline/releases/latest/download/techline-studio.zip). Forms save answers in the note and activity charts read your vault.
+Save the linked file as `Showcase.md` anywhere in your vault. It is an optional sample note with 11 categories and 49 examples. Open Reading view to explore it or Source mode to copy a section. **Native** examples need only the theme. **Studio** examples use the optional plugin. Work on a copy when trying forms or list sorting.
+
+For AI-assisted writing, attach the file or give your assistant the raw link above. If it cannot open links, upload the Markdown file. Share only the material needed for your task. Neither project sends your notes to an AI service.
+
+> Read Showcase.md as a style reference. Create a Markdown note for [my task]. Use only the relevant examples and preserve their syntax. Prefer Native blocks unless I say Studio is enabled. Replace sample data with my content and omit saved form results. Return only the finished note.
 
 ## Contents
 
@@ -31,7 +35,11 @@ Save the file anywhere in your vault. Open it in Reading view to explore all 11 
 
 **Requirements.** Obsidian 1.6.0 or later. Techline uses system fonts and embeds its icons for offline use. Only `manifest.json` and `theme.css` are required. To install manually without the ZIP, copy both files from the same [release](https://github.com/latenors/techline/releases/latest) to `.obsidian/themes/Techline/`.
 
-**Optional extensions.** Download [Techline Studio](https://github.com/latenors/techline/releases/latest/download/techline-studio.zip) separately. Extract the `techline-studio` folder into `.obsidian/plugins/`, restart Obsidian and enable Techline Studio under Community plugins. Existing notes with the previous code block names remain supported. Open Reading view to use its interactive examples. Style Settings lets you adjust line height, reading width, title and file tree sizes, callout icon size, table density, list markers and card shadows.
+**Style template.** [Save the current sample note](https://raw.githubusercontent.com/latenors/techline/main/examples/Showcase.md) separately. Community theme installation does not copy notes into your vault. For the new table footer and updated dark mode, use [theme.css](https://github.com/latenors/techline/raw/refs/heads/main/theme.css) and [manifest.json](https://github.com/latenors/techline/raw/refs/heads/main/manifest.json) from main together. These changes are not in the 1.8.0 release.
+
+**[Techline Studio](https://github.com/latenors/techline-studio) is optional.** Installing the theme does not install or enable the plugin. Download [Techline Studio](https://github.com/latenors/techline/releases/download/1.8.0/techline-studio.zip) separately. Extract the `techline-studio` folder into `.obsidian/plugins/`, restart Obsidian and enable Techline Studio under Community plugins. Existing notes with the previous code block names remain supported. Open Reading view to use its interactive examples.
+
+**Style Settings** lets you adjust line height, reading width, title and file tree sizes, callout icon size, table density, list markers and card shadows.
 
 ## Typography and tables
 
@@ -44,11 +52,19 @@ Column headings are bold. Body cells use regular weight, including the first col
 | Review the layout | ==Design== | Monday |
 | Test navigation | `Development` | Tuesday |
 
+Use `[!table-footer]` for a full-width note below a Markdown table. Keep a blank quoted line before the final paragraph. It looks like a single footer row and remains editable as text. Nested quotes use a lighter panel in dark mode.
+
+![Light mode table footer and nested quote](screenshots/light.png)
+
+![Dark mode table footer and nested quote](screenshots/dark.png)
+
 ![Category and project tables](screenshots/table.png)
 
 ## Lists and cards
 
 List icons align with the first line. Use a hard line break for a second line of detail. In Studio, drag an ordered list item or use Option + Up or Down to reorder the source. On mobile, tap the handle to move an item one place. With Studio, folder names ending in a slash and nested links form a collapsible file tree.
+
+![Lists and nested quotes at phone width](screenshots/mobile.png)
 
 ![Image and text cards](screenshots/cards.png)
 

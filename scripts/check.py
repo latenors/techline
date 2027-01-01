@@ -39,7 +39,8 @@ assert sections[0] == "Contents" and len(sections[1:]) == 11
 assert re.findall(r"^- \[\[#([^|]+)\|[^\]]+\]\]$", showcase, re.M) == sections[1:]
 headings = re.findall(r"^#{1,3} (.+)$", showcase, re.M)
 assert len(set(headings)) == len(headings)
-assert showcase.count("\n### ") == 48
+assert showcase.count("\n### ") == 49
+assert "> [!table-footer]" in showcase and '[data-callout="table-footer"]' in css
 for target in re.findall(r"\[\[([^|\]]+)", showcase):
     assert target.startswith("#")
     if target.startswith("#^"):
@@ -57,5 +58,5 @@ assert {src for kind, src in blocks if kind == "techline"} == {
 forms = [json.loads(src) for kind, src in blocks if kind == "techline-confirm"]
 assert len(forms) == 2 and forms[1]["mode"] == "manual"
 assert forms[0]["options"][forms[0]["result"]["choice"]]["title"] == forms[0]["result"]["selected"]
-assert "releases/latest/download/Techline-Showcase.md" in (root / "README.md").read_text()
+assert "raw.githubusercontent.com/latenors/techline/main/examples/Showcase.md" in (root / "README.md").read_text()
 print("Showcase passed")

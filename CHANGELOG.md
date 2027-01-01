@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Add a Markdown table footer and multiline Mermaid labels to the style template.
+- Align callout icons with titles and unify emphasis across light and dark modes.
+- Improve dark sidebar contrast, search focus borders and nested quotes.
+- Refresh desktop and narrow-screen examples and document AI-assisted use.
+
 ## 1.8.0
 
 - Outlined tags now use a light gray background (#eeeeee) on hover. Text and border colors stay unchanged.

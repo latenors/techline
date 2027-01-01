@@ -11,6 +11,8 @@ Open this note in Reading view to explore the examples. Switch to Source mode to
 **Native** · Obsidian and the Techline theme are enough.\
 **Studio** · Enable Techline Studio 1.4.0 or later in Reading view. Without it, custom blocks show their source and chart tables stay readable.
 
+**Using this file with AI** · Ask your assistant to read this note as a style reference, select only the examples needed for your task and replace the sample values. Specify whether Studio is enabled. Omit the example result when creating a fresh form.
+
 ## Contents
 
 - [[#Tables|Tables]]
@@ -51,6 +53,19 @@ Open this note in Reading view to explore the examples. Switch to Source mode to
 | Type and color | Done | Maya | 09:41 |
 | Component styles | In progress | Jonas | 10:20 |
 | Interaction tests | Pending | Lin | 14:30 |
+
+### Table with footer
+
+**Native** · The last paragraph spans the full width of the table. Leave a blank quoted line between the last item and the footer.
+
+> [!table-footer]
+> | Item | Size | Qty | Unit price | Amount |
+> | --- | --- | --- | --- | --- |
+> | Notebook | A5 | 3 | $12 | $36 |
+> | Pen | 0.5 mm | 5 | $4 | $20 |
+> | Folder | A4 | 2 | $8 | $16 |
+>
+> Total $72, including tax.
 
 ### Date ranges
 
@@ -479,12 +494,18 @@ $$
 > [!map] support-triage · Run #4821 *Completed · 5.30s*
 > ```mermaid
 > flowchart LR
->   A["New support ticket<br/>T–20931 · webhook"]:::trigger
->   B["Plan the response<br/>3 tool calls · 1.2s"]:::model
->   C["Search docs<br/>4 passages · 312ms"]:::docs
->   D["Query CRM<br/>12 rows · 84ms"]:::database
->   E["List charges<br/>2 charges · 640ms"]:::charges
->   F["Draft reply<br/>Refund queued · 0.8s"]:::output
+>   A["`New support ticket
+> T–20931 · webhook`"]:::trigger
+>   B["`Plan the response
+> 3 tool calls · 1.2s`"]:::model
+>   C["`Search docs
+> 4 passages · 312ms`"]:::docs
+>   D["`Query CRM
+> 12 rows · 84ms`"]:::database
+>   E["`List charges
+> 2 charges · 640ms`"]:::charges
+>   F["`Draft reply
+> Refund queued · 0.8s`"]:::output
 >   A --- B
 >   B --- C & D & E
 >   C & D & E --- F
