@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.8.0
+
+- Outlined tags now use a light gray background (#eeeeee) on hover. Text and border colors stay unchanged.
+
 ## 1.7.1
 
 - Use system fonts for text, headings and code. Line breaks may vary by device.
