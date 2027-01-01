@@ -54,19 +54,22 @@ Column headings are bold. Body cells use regular weight, including the first col
 
 Use `[!table-footer]` for a full-width note below a Markdown table. Keep a blank quoted line before the final paragraph. It looks like a single footer row and remains editable as text. Nested quotes use a lighter panel in dark mode.
 
-![Light mode table footer and nested quote](screenshots/light.png)
+<p align="center">
+  <a href="screenshots/light.png"><img src="screenshots/light.png" alt="Light mode table footer and nested quote" width="46%"></a>
+  <a href="screenshots/dark.png"><img src="screenshots/dark.png" alt="Dark mode table footer and nested quote" width="46%"></a>
+</p>
 
-![Dark mode table footer and nested quote](screenshots/dark.png)
-
-![Category and project tables](screenshots/table.png)
+<p align="center">
+  <a href="screenshots/table.png"><img src="screenshots/table.png" alt="Category and project tables" width="480"></a>
+</p>
 
 ## Lists and cards
 
 List icons align with the first line. Use a hard line break for a second line of detail. In Studio, drag an ordered list item or use Option + Up or Down to reorder the source. On mobile, tap the handle to move an item one place. With Studio, folder names ending in a slash and nested links form a collapsible file tree.
 
-![Lists and nested quotes at phone width](screenshots/mobile.png)
-
-![Image and text cards](screenshots/cards.png)
+<p align="center">
+  <a href="screenshots/cards.png"><img src="screenshots/cards.png" alt="Image and text cards" width="560"></a>
+</p>
 
 Each card has its own border. The group has no frame. A three-column layout becomes a single column in narrow panes. Omit the metadata after `card` for a text-only card.
 
@@ -80,6 +83,15 @@ Each card has its own border. The group has no frame. A three-column layout beco
 ```
 
 For a board, group `todo`, `info` and `success` callouts inside an `example` callout. Move the task line to change its column.
+
+<details>
+<summary>View the mobile layout for lists and nested quotes</summary>
+
+<p align="center">
+  <a href="screenshots/mobile.png"><img src="screenshots/mobile.png" alt="Lists and nested quotes at phone width" width="224"></a>
+</p>
+
+</details>
 
 ## Tasks and deployment
 
@@ -95,7 +107,9 @@ Green marks completed work, purple marks the current step, red indicates a block
 
 Studio adds completion counts, interactive examples and a deployment timeline from a table inside `[!progress]`. Choose a 7-, 14- or 30-day window, or show all dates. Use the columns Date, Stage, Task, Status, Owner and Notes. Earlier column names still work. Without Studio, the table stays readable and the `techline-preview`, `techline-confirm` and `techline` blocks display their source.
 
-![Task list, stage progress and timeline](screenshots/task-progress.png)
+<p align="center">
+  <a href="screenshots/task-progress.png"><img src="screenshots/task-progress.png" alt="Task list, stage progress and timeline" width="460"></a>
+</p>
 
 ## Decisions and callouts
 
@@ -122,13 +136,17 @@ Use `[!example|prompt]` for instructions and input material. The Studio dialogue
 
 Set the fence language to `json`, `javascript` or `text` for structured data, code or plain text. Use dollar signs for inline math and double dollar signs for display math. Branching workflows, flowcharts and sequence diagrams share black node outlines and a dotted canvas. The theme styles native Mermaid diagrams without Studio.
 
-![Parallel workflow with a shared result](screenshots/map.png)
+<p align="center">
+  <a href="screenshots/map.png"><img src="screenshots/map.png" alt="Parallel workflow with a shared result" width="560"></a>
+</p>
 
 ## Data and charts
 
 Studio groups Markdown notes by folder, creation month or last modification date. A note counts once in the 7, 30 or 90 day view. The stats and funnel components read tables in the note. Select a chart segment to inspect its value and share.
 
-![Distribution and market comparison](screenshots/assets.png)
+<p align="center">
+  <a href="screenshots/assets.png"><img src="screenshots/assets.png" alt="Distribution and market comparison" width="400"></a>
+</p>
 
 Teal and blue identify the primary data series. Warm accents distinguish additional categories. The market view compares two periods across stocks, economic indicators, event counts, exchange rates, indices and portfolios. The solid line represents the current series. The dashed line represents the previous series. Percentage metrics show changes in percentage points. Example values are simulated.
 
