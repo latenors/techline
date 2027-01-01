@@ -9,9 +9,9 @@ contents: "[[#Contents]]"
 Open this note in Reading view to explore the examples. Switch to Source mode to copy the Markdown. Keep a fresh copy if you plan to save form answers or reorder tasks.
 
 **Native** · Obsidian and the Techline theme are enough.\
-**Studio** · Enable Techline Studio 1.4.0 or later in Reading view. Without it, custom blocks show their source and chart tables stay readable.
+**Techhub** · Enable Techhub in Reading view. Without it, custom blocks show their source and chart tables stay readable.
 
-**Using this file with AI** · Ask your assistant to read this note as a style reference, select only the examples needed for your task and replace the sample values. Specify whether Studio is enabled. Omit the example result when creating a fresh form.
+**Using this file with AI** · Ask your assistant to read this note as a style reference, select only the examples needed for your task and replace the sample values. Specify whether Techhub is enabled. Omit the example result when creating a fresh form.
 
 ## Contents
 
@@ -83,11 +83,11 @@ Open this note in Reading view to explore the examples. Switch to Source mode to
 | Time | Task | Location |
 | --- | --- | --- |
 | 09:30 | Design review | Room A |
-| 14:00 | Interaction tests | Studio |
+| 14:00 | Interaction tests | Techhub |
 
 ### Feature comparison
 
-**Native** · **Studio** replaces the comparison symbols with icons.
+**Native** · **Techhub** replaces the comparison symbols with icons.
 
 | Feature | Basic | Pro |
 | --- | :---: | :---: |
@@ -107,7 +107,7 @@ Open this note in Reading view to explore the examples. Switch to Source mode to
 
 ### Note cohorts
 
-**Studio** · Groups notes in this vault by creation month.
+**Techhub** · Groups notes in this vault by creation month.
 
 ```techline
 cohort-table
@@ -119,7 +119,7 @@ cohort-table
 
 **Native**
 
-<h1>Heading 1 · Studio</h1>
+<h1>Heading 1 · Techhub</h1>
 <h2>Heading 2 · Workspace</h2>
 <h3>Heading 3 · Components</h3>
 <h4>Heading 4 · Details</h4>
@@ -152,7 +152,7 @@ We finished the home page layout today. The next review is on Friday. System fon
 
 ### Tags
 
-**Native** · **Studio** adds colors to tag outlines.
+**Native** · **Techhub** adds colors to tag outlines.
 
 #Design #Project/Review #Techline
 
@@ -166,7 +166,7 @@ We finished the home page layout today. The next review is on Friday. System fon
 
 ### Unordered list
 
-**Native** · **Studio** selects icons based on each entry.
+**Native** · **Techhub** selects icons based on each entry.
 
 - **Maya** updated the home page *09:42*\
   Design · Adjusted heading and card spacing
@@ -179,7 +179,7 @@ We finished the home page layout today. The next review is on Friday. System fon
 
 ### Ordered list
 
-**Native** · **Studio** adds handles for reordering the actual list.
+**Native** · **Techhub** adds handles for reordering the actual list.
 
 1. **Check search ranking** *Tomorrow*\
    APP-397 · Search
@@ -192,7 +192,7 @@ We finished the home page layout today. The next review is on Friday. System fon
 
 ### File tree
 
-**Native** · **Studio** adds folder controls. These file names link to sections in this note.
+**Native** · **Techhub** adds folder controls. These file names link to sections in this note.
 
 - Workspace/
   - Projects/
@@ -271,7 +271,7 @@ Workspace/
 
 ### Task list
 
-**Native** · **Studio** adds counts and a status picker.
+**Native** · **Techhub** adds counts and a status picker.
 
 - [x] **Create a workspace**
 - [ ] **Check the layout** #Active
@@ -285,7 +285,7 @@ tasks
 
 ### Multiple stages
 
-**Native** · **Studio** adds a stage picker.
+**Native** · **Techhub** adds a stage picker.
 
 > [!stages] Page review
 > 1. Prepare
@@ -301,7 +301,7 @@ stages
 
 ### Work and deployment
 
-**Native** · **Studio** turns this table into a filterable timeline.
+**Native** · **Techhub** turns this table into a filterable timeline.
 
 > [!progress] Release plan · Deployment progress
 >
@@ -342,7 +342,7 @@ stages
 
 ### Conversation
 
-**Studio**
+**Techhub**
 
 Switch speakers and message types. Copy the exchange and replace the names and messages.
 
@@ -352,13 +352,13 @@ dialogue
 
 ### Decision form
 
-**Studio** · This saved example can be edited. Confirming writes to this note.
+**Techhub** · This saved example can be edited. Confirming writes to this note.
 
 ```techline-confirm
 {
   "context": "Techline  /  Release plan  /  01",
   "question": "What should this release include?",
-  "detail": "The theme works independently. Including Studio changes the test scope and schedule.",
+  "detail": "The theme works independently. Including Techhub changes the test scope and schedule.",
   "options": [
     {
       "title": "Theme only",
@@ -366,13 +366,13 @@ dialogue
       "recommended": true
     },
     {
-      "title": "Release the theme and Studio together",
+      "title": "Release the theme and Techhub together",
       "detail": "Deliver both packages after compatibility testing."
     }
   ],
   "result": {
     "choice": 1,
-    "selected": "Release the theme and Studio together",
+    "selected": "Release the theme and Techhub together",
     "note": "",
     "confirmedAt": "2026-12-29T14:33:51.245Z"
   }
@@ -381,7 +381,7 @@ dialogue
 
 ### Manual checklist
 
-**Studio** · Saving updates the checklist in this note.
+**Techhub** · Saving updates the checklist in this note.
 
 ```techline-confirm
 {
@@ -416,7 +416,7 @@ dialogue
 > [!tip]+ Reuse a layout
 > Switch to Source mode and copy the entire callout, including the leading quote marks.
 
-**Studio**
+**Techhub**
 
 Choose a callout type to compare its icon and color. Try fixed, expanded and collapsed views.
 
@@ -426,7 +426,7 @@ callouts
 
 ### Frequently asked questions
 
-**Native** · **Studio** adds a question picker.
+**Native** · **Techhub** adds a question picker.
 
 > [!question]- How do I reuse an example?
 > Copy its Markdown in Source mode and paste it into another note.
@@ -456,7 +456,7 @@ faq
 **Native**
 
 ```javascript
-const title = "Studio"
+const title = "Techhub"
 console.log(title)
 ```
 
@@ -537,7 +537,7 @@ sequenceDiagram
 
 ### Folder rankings
 
-**Studio** · Ranks folders by note count in this vault.
+**Techhub** · Ranks folders by note count in this vault.
 
 ```techline
 leaderboard
@@ -545,7 +545,7 @@ leaderboard
 
 ### Activity bars
 
-**Studio** · Counts each note once by its last edit.
+**Techhub** · Counts each note once by its last edit.
 
 ```techline
 streak-peek-card
@@ -553,7 +553,7 @@ streak-peek-card
 
 ### Summary statistics
 
-**Native** · **Studio** plots the series below the table.
+**Native** · **Techhub** plots the series below the table.
 
 > [!stats] Service overview · Last 30 days
 >
@@ -568,7 +568,7 @@ streak-peek-card
 
 ### Conversion funnel
 
-**Native** · **Studio** adds a funnel with segment filters.
+**Native** · **Techhub** adds a funnel with segment filters.
 
 > [!funnel] Signup funnel · Last 30 days
 >
@@ -588,7 +588,7 @@ streak-peek-card
 
 ### Pie chart
 
-**Native** · **Studio** adds an interactive legend.
+**Native** · **Techhub** adds an interactive legend.
 
 ```mermaid
 pie title October expenses (CNY)
@@ -602,7 +602,7 @@ pie title October expenses (CNY)
 
 ### Market and trends
 
-**Native** · **Studio** plots each series and compares periods.
+**Native** · **Techhub** plots each series and compares periods.
 
 > [!market] Market trends · Sample data
 >
@@ -638,9 +638,9 @@ pie title October expenses (CNY)
 
 **Native**
 
-This sentence is the source of the embed below. ^studio-sample
+This sentence is the source of the embed below. ^techhub-sample
 
-![[#^studio-sample]]
+![[#^techhub-sample]]
 
 ### Footnote
 
