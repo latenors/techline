@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.7.1
+
+- Use system fonts for text, headings and code. Line breaks may vary by device.
+- Reduce theme.css to 182,526 bytes by removing bundled fonts, the fallback cover and an unused icon.
+- Keep card shadows off by default. Enable Show card shadows in Style Settings to turn them on.
+- Improve icon, color and layout compatibility on older browsers.
+
 ## 1.7.0
 
 - Explore 11 categories in a self-contained English Showcase note.

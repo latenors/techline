@@ -29,7 +29,7 @@ Save the file anywhere in your vault. Open it in Reading view to explore all 11 
 
 **Manual installation.** Download [Techline.zip](https://github.com/latenors/techline/releases/latest/download/Techline.zip). Extract the `Techline` folder into `.obsidian/themes/` in your vault. Open Settings → Appearance and select Techline.
 
-**Requirements.** Obsidian 1.6.0 or later. The theme loads its fonts and icons locally. Only `manifest.json` and `theme.css` are required. To install manually without the ZIP, copy both files from the same [release](https://github.com/latenors/techline/releases/latest) to `.obsidian/themes/Techline/`.
+**Requirements.** Obsidian 1.6.0 or later. Techline uses system fonts and embeds its icons for offline use. Only `manifest.json` and `theme.css` are required. To install manually without the ZIP, copy both files from the same [release](https://github.com/latenors/techline/releases/latest) to `.obsidian/themes/Techline/`.
 
 **Optional extensions.** Download [Techline Studio](https://github.com/latenors/techline/releases/latest/download/techline-studio.zip) separately. Extract the `techline-studio` folder into `.obsidian/plugins/`, restart Obsidian and enable Techline Studio under Community plugins. Existing notes with the previous code block names remain supported. Open Reading view to use its interactive examples. Style Settings lets you adjust line height, reading width, title and file tree sizes, callout icon size, table density, list markers and card shadows.
 
@@ -118,7 +118,6 @@ Teal and blue identify the primary data series. Warm accents distinguish additio
 
 ## Credits and licenses
 
-- [Geist and Geist Mono](https://github.com/vercel/geist-font) and [Host Grotesk](https://github.com/Element-Type/HostGrotesk) — SIL Open Font License 1.1.
 - [Hugeicons Free](https://hugeicons.com/) — MIT, © 2025 Hugeicons.
 - Design references include [Kokonut UI](https://kokonutui.pro/), [Minimal](https://github.com/kepano/obsidian-minimal) and [Things](https://github.com/colineckert/obsidian-things).
 

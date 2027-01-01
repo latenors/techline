@@ -115,7 +115,7 @@ cohort-table
 
 **Native**
 
-We finished the home page layout today. The next review is on Friday. Geist Regular · 0123456789
+We finished the home page layout today. The next review is on Friday. System font · 0123456789
 
 ### Emphasis
 
