@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.2
+
+- Explore light and dark layouts in an animated preview.
+- Download the [style template](https://github.com/latenors/techline/releases/download/1.8.2/Techline-Showcase.md) or [AI kit](https://github.com/latenors/techline/releases/download/1.8.2/Techline-AI-Kit.zip) with 49 examples in 11 categories and two Markdown prompts.
+- Follow separate setup instructions for the theme and optional Techhub plugin. Theme styles are unchanged.
+
 ## 1.8.1
 
 - Link the optional Techhub plugin and preserve existing code block names.

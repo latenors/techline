@@ -6,7 +6,7 @@ Give your AI assistant a library of Markdown examples. Turn a rough brief into a
 
 ![Techline · A release note](screenshots/guide-cover.png)
 
-**1.8.1** &nbsp; / &nbsp; Obsidian 1.6.0+ &nbsp; / &nbsp; Desktop and mobile &nbsp; / &nbsp; Light and dark &nbsp; / &nbsp; MIT or Apache-2.0
+**1.8.2** &nbsp; / &nbsp; Obsidian 1.6.0+ &nbsp; / &nbsp; Desktop and mobile &nbsp; / &nbsp; Light and dark &nbsp; / &nbsp; MIT or Apache-2.0
 
 ## From a brief to a working note
 
