@@ -5,6 +5,7 @@
 node_modules/
 dist/
 *.zip
+!examples/Techline-AI-Kit.zip
 __pycache__/
 
 .factory/settings.local.json

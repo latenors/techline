@@ -13,7 +13,9 @@ Open this note in Reading view to explore the examples. Switch to Source mode to
 **Native** · Obsidian and the Techline theme are enough.\
 **Techhub** · Enable Techhub in Reading view. Without it, custom blocks show their source and chart tables stay readable.
 
-**Using this file with AI** · Ask your assistant to read this note as a style reference, select only the examples needed for your task and replace the sample values. Specify whether Techhub is enabled. Omit the example result when creating a fresh form.
+**Using this file with AI** · Attach this complete reference (11 categories, 49 examples). Choose a standing style instruction or a backup-first reformat of the active note.
+
+[Two Markdown prompts](https://github.com/latenors/techline/blob/main/examples/AI-Prompts.md) · [Component reference](https://github.com/latenors/techline/blob/main/examples/Component-Reference.md)
 
 ## Contents
 
