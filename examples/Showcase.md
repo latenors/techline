@@ -6,6 +6,8 @@ contents: "[[#Contents]]"
 ---
 # Techline Showcase
 
+[Techline theme](https://community.obsidian.md/themes/techline) · [Techhub plugin](https://community.obsidian.md/plugins/techhub)
+
 Open this note in Reading view to explore the examples. Switch to Source mode to copy the Markdown. Keep a fresh copy if you plan to save form answers or reorder tasks.
 
 **Native** · Obsidian and the Techline theme are enough.\

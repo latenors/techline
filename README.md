@@ -1,5 +1,7 @@
 # Techline
 
+[Install Techline](https://community.obsidian.md/themes/techline) · [Get the optional Techhub plugin](https://community.obsidian.md/plugins/techhub)
+
 A standalone Obsidian theme for light and dark mode. Build tables, boards and release plans with an AI-ready Markdown style template.
 
 Track a release from its first checklist to deployment in one note. Use the theme on its own for Markdown layouts. Techhub adds interactive charts, list sorting and forms that save decisions in the note.
@@ -37,7 +39,7 @@ For AI-assisted writing, attach the file or give your assistant the raw link abo
 
 **Style template.** [Save the current sample note](https://raw.githubusercontent.com/latenors/techline/main/examples/Showcase.md) separately. Community theme installation does not copy notes into your vault. Techline 1.8.1 includes the table footer and updated dark mode.
 
-**[Techhub](https://github.com/latenors/techhub) is optional.** Download [Techhub 1.4.1](https://github.com/latenors/techhub/releases/download/1.4.1/techhub.zip) separately. Extract the `techhub` folder into `.obsidian/plugins/` and restart Obsidian. Enable Techhub in Community plugins and open Reading view. Existing `techline`, `techline-confirm` and `techline-preview` blocks keep working.
+**Optional plugin.** Open [Techhub in Community plugins](https://community.obsidian.md/plugins/techhub), then install and enable it in your vault. Open the sample in Reading view for interactive charts, list sorting and decision forms. Installing Techline alone leaves Techhub disabled or uninstalled. For manual setup, follow the [Techhub installation guide](https://github.com/latenors/techhub#install). Existing `techline`, `techline-confirm` and `techline-preview` blocks keep working.
 
 **Style Settings** lets you adjust line height, reading width, title and file tree sizes, callout icon size, table density, list markers and card shadows.
 
